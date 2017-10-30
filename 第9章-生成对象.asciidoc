@@ -1,0 +1,4 @@
+> 单例(Singleton)模式：生成一个且只生成一个对象实例的特殊类
+> 工厂方法(Factory Method)模式：构建创建者类的继承层级
+> 抽象工厂(Abstract Factory)模式：功能相关的创建
+> 原型(Prototype)模式：使用克隆来生成对象 
